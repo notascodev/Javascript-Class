@@ -1,0 +1,175 @@
+body{
+    padding: 30px;
+   
+}
+
+.event-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+
+h1{
+    text-align: center;
+}
+
+.onclick-event{
+    box-shadow: 0 0 20px 2px rgb(224, 185, 185);
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 15px;
+    padding: 40px 30px;
+}
+
+.onclick-event label{
+    font-size: 1.4rem;
+}
+
+.onclick-event input{
+    padding: 5px;
+}
+
+.onclick-event button{
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: white;
+    background: green;
+    font-size: 1.2rem;
+}
+
+.ondblclick-event, .over-event{
+    box-shadow: 0 0 20px 2px rgb(224, 185, 185);
+    padding: 40px 30px;
+}
+
+.ondblclick-event .balls{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.ondblclick-event .balls .ball1{
+    width: 100%;
+    height: 10rem;
+    border-radius: 100%;
+    background-color: red;
+}
+
+.ondblclick-event .balls .ball2{
+    background-color: green;
+    border-radius: 100%;
+    width: 100%;
+    height: 10rem;
+}
+
+.ondblclick-event button{
+    margin-left: 10px;
+    margin-top: 40px;
+    padding: 8px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: white;
+    background: purple;
+    font-size: 1.2rem;
+}
+
+.over-event #blue-box{
+    width: 50%;
+    height: 10rem;
+    background: royalblue;
+    margin-top: 40px;
+    margin-left: 75px;
+}
+
+.over-event #pink-box{
+    width: 50%;
+    height: 10rem;
+    background: pink;
+    margin-top: 40px;
+    margin-left: 75px;
+}
+
+.key-event{
+    display: grid;
+    box-shadow: 0 0 20px 2px rgb(224, 185, 185);
+    padding: 40px 20px;
+
+}
+
+#row1, #row2, #row3{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 40px;
+    position: relative;
+}
+
+#top, #right, #left, #bottom{
+    width: 100%;
+    height: 7rem;
+    border-radius: 100%;
+}
+
+#top{
+    background: red;
+}
+
+#left{
+    background: green;
+}
+
+#bottom{
+    background: blue
+}
+
+#right{
+    background: yellow;
+}
+
+.common-event, .window-event{
+    box-shadow: 0 0 20px 2px rgb(224, 185, 185);
+    padding: 40px 20px;
+}
+
+.key-event input{
+    width: 13px;
+    border: none;
+    outline: none;
+    margin-top: 45px;
+    margin-left: 50px;
+}
+
+
+.common-event-container #common-button, .common-event #reset-button{
+    margin-top: 20px;
+    border: none;
+    border-radius: 3%;
+    outline: none;
+    cursor: pointer;
+    color: white;
+    background: rgb(230, 172, 84);
+    font-size: 1.5rem;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.common-event #reset-button{
+    background: rgb(9, 161, 172);
+}
+
+.common-event #common-input{
+    padding: 10px;
+    width: 95%;
+}
+
+.window-event #lorem{
+    border: 1px solid black;
+    padding: 10px;
+    height: 8rem;
+    overflow-y: scroll;
+}

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="eventstyle.css">
+    <link rel="stylesheet" href="domstyle.css">
+    <link rel="stylesheet" href="async.css">
+</head>
+<body id="body-tag">
+
+    <h1></h1>
+    <p></p>
+
+    <!-- events-concept -->
+    <!-- <section>
+        <h1>Events</h1>
+        <div class="event-container">
+        <div class="onclick-event">
+            <h1>Click Event - Method 1</h1>
+            <label for="name">Name</label>
+            <input type="text" id="name">
+            <label for="age">Age</label>
+            <input type="text" id="age">
+            <button onclick="vote()" id="vote">check eligibility</button>
+        </div>
+
+        <div class="ondblclick-event">
+        <h1>Click Event - Method 2 & 3</h1>
+            <div class="balls">
+                <div class="ball1"></div>
+                <div class="ball2"></div>
+            </div>
+            <button id="red">Trigger red ball</button>
+            <button id="green">Trigger green ball</button>
+        </div>
+
+        <div class="over-event">
+            <h1>Mouse Event</h1>
+            <div id="blue-box">over/move</div>
+            <div id="pink-box">enter/leave</div>
+            <p id="coordinates"></p>
+        </div>
+
+        <div class="key-event">
+            <h1>Keyboard Event</h1>
+            <div class="key-container">
+                <div id="row1">
+                    <div></div>
+                    <div id="top">
+                        <input type="text">
+                    </div>
+                    <div></div>
+                </div>
+                <div id="row2">
+                    <div id="left">
+                        <input type="text">
+                    </div>
+                    <div></div>
+                    <div id="right">
+                        <input type="text">
+                    </div>
+                </div>
+                <div id="row3">
+                    <div></div>
+                    <div id="bottom">
+                        <input type="text">
+                    </div>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="common-event">
+            <h1>Form Event</h1>
+            <form class="common-event-container" id="form">
+                <input type="text" id="common-input" placeholder="focus & focusin">
+                <button id="common-button">focus out</button>
+                <button id="reset-button" type="reset">reset</button>
+            </form>
+        </div>
+
+        <div class="window-event">
+            <h1>Window Event</h1>
+            <div id="lorem">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Possimus velit quod architecto? Assumenda iste obcaecati hic laborum cum asperiores fugiat illum molestiae? Assumenda, quia ad error repudiandae veritatis eos numquam nobis quis pariatur sed quisquam quos, ullam ipsam eaque in nemo ipsa, distinctio quae facilis dolor optio deleniti nesciunt libero placeat. Odio sapiente temporibus quas? Soluta repellat rerum adipisci voluptatem?</div>
+        </div>
+    
+        </div>
+    </section> -->
+    
+    <!-- dom-concept -->
+    <!-- <section>
+        <h1>DOM</h1>
+        <div class="dom-container">
+            <div>
+                <h2>activeElement & addeventlistener</h2>
+                <label for="active">Active Label</label>
+                <input type="text">
+                <button>touch</button>
+                <p id="active-element"></p>
+            </div>
+            <div id="appendElement">
+                <h2>create Element, append child, create attribute</h2>
+                
+            </div>
+            <div id="getElementBy">
+                <h2>getElementBy*</h2>
+                <span class="span-tag">Lorem ipsum dolor sit amet.</span>
+                <span class="span-tag">Lorem ipsum dolor sit amet consectetur.</span>
+                <span class="span-tag">Lorem ipsum dolor sit amet consectetur adipisicing.</span>
+            </div>
+            <div id="querySelector">
+                <h2>query selector</h2>
+                <figure>
+                    <img src="https://image.hm.com/assets/hm/ab/43/ab43dd593aab2d8a6ca4cb19093ff2bfde419585.jpg?imwidth=768" alt="black shirt">
+                    <figcaption>Black Shirt</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://image.hm.com/assets/hm/0b/27/0b272db3836c2f43227b0e6693fc007ba4241cd2.jpg?imwidth=768" alt="black shirt">
+                    <figcaption>Blue Shirt</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://image.hm.com/assets/hm/0d/59/0d590f305a072a1492b401309bc644db74f4acb8.jpg?imwidth=768" alt="black shirt">
+                    <figcaption>Green Shirt</figcaption>
+                </figure>
+            </div>
+            <div class="methods">
+                <h2>methods</h2>
+                <p>children method</p>
+                <span id="children-m"></span>
+                <p>childNodes method</p>
+                <span id="childNode-m"></span>
+                <p>Class List method</p>
+                <span id="classList-m">
+                    <table>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Name</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Hema</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Geetha</td>
+                        </tr>
+                    </table>
+                    <button id="as" class="add-style">Add Style</button>
+                    <button id="rs">Remove Style</button>
+                    <p id="className-m" class="your-class">Class Name method</p>
+                    <span id="spanClass">
+                    </span>
+                    <p>Contains method</p>
+                    <span id="contains-m"></span>
+                    <p>First/Last child method</p>
+                    <select name="fruit" id="child-method" >
+                        <option >apple</option>
+                        <option >orange</option>
+                        <option >papaya</option>
+                        <option >grapes</option>
+                        <option >water melon</option>
+                    </select>
+                    <br>
+                    <span id="first-child"></span>
+                    <br>
+                    <span id="last-child"></span>
+                    <br>
+                    <p>Focus/blur method</p>
+                    <input type="text" id="focus-blur-inp">
+                    <button id="get-focus">focus</button>
+                    <button id="lose-focus">blur</button>
+                    <p>Get attribute method</p>
+                    <span id="get-attribute"></span>
+                    <p>Inner Text, Html, Text Content</p>
+                    <span id="inner-content">change text</span>
+                </span>
+            </div>
+        </div>
+    </section> -->
+
+    <section>
+        <h1>Async</h1>
+        <div class="async-container">
+            <div id="callback">
+                <h2>Callback Functions</h2>
+                <p id="callback-p1"></p>
+                <p id="callback-p2"></p>
+            </div>
+            <div id="async">
+                <h2>Asynchronous</h2>
+                <span>Set Time Out</span>
+                <p id="settimeout"></p>
+                <span>Set Time Interval</span>
+                <p id="setinterval"></p>
+                <span>Promises</span>
+                <p id="promise-p"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="async-await-container">
+         <div id="async-await">
+            
+        </div>
+    </section>
+
+    <script>
+        function vote(){
+             let name = document.getElementById('name').value
+             let vote_age = document.getElementById('age').value
+            if(vote_age >= 18){
+                console.log(name,' eligible to vote')
+            }else{
+                console.log(name,' not Eligible to vote')
+            }
+        }
+    </script>
+
+    <!-- <script src="1.variables.js"></script> -->
+    <!-- <script src="3.datatypes.js"></script> -->
+    <!-- <script src="4.operators.js"></script> -->
+    <!-- <script src="5.functions.js"></script> -->
+    <!-- <script src="6.control-flow-statements.js"></script> -->
+    <!-- <script src="7.loops.js"></script> -->
+    <!-- <script src="8.Arrays.js"></script> -->
+    <!-- <script src="9.objects.js"></script> -->
+    <!-- <script src="10.Events.js"></script> -->
+    <!-- <script src="11.dom.js"></script> -->
+    <script src="12.async.js"></script>
+</body>
+</html>
